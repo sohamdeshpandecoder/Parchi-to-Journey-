@@ -1,0 +1,6 @@
+{
+  "name": "Parchi-to-Journey",
+  "description": "AI-powered public transport journey planner for Chhatrapati Sambhajinagar that reads exam hall tickets and hospital appointment slips to calculate accessible bus routes, leave-home times, Marathi conductor cards, and night travel safety plans.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

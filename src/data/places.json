@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "city": "Chhatrapati Sambhajinagar",
+    "state": "Maharashtra",
+    "dataBadge": "ESTIMATE",
+    "source": "OpenStreetMap reference coordinates & curated city landmarks",
+    "lastUpdated": "2026-12-29"
+  },
+  "places": [
+    {
+      "id": "place-railway",
+      "name": "Chhatrapati Sambhajinagar Railway Station",
+      "area": "Station Road",
+      "category": "transit",
+      "lat": 19.8602,
+      "lng": 75.3114,
+      "nearestStopId": "demo-railway",
+      "keywords": ["railway", "station", "train", "aurangabad station", "padampura"]
+    },
+    {
+      "id": "place-cbs",
+      "name": "Central Bus Stand (CBS)",
+      "area": "Adalat Road",
+      "category": "transit",
+      "lat": 19.8780,
+      "lng": 75.3168,
+      "nearestStopId": "demo-cbs",
+      "keywords": ["cbs", "central bus stand", "bus stand", "adalat road"]
+    },
+    {
+      "id": "place-gmc",
+      "name": "Government Medical College & Ghati Hospital",
+      "area": "Panchakki Road",
+      "category": "hospital",
+      "lat": 19.8886,
+      "lng": 75.3177,
+      "nearestStopId": "demo-gmc",
+      "keywords": ["ghati", "gmc", "gmch", "government medical", "hospital", "opd"]
+    },
+    {
+      "id": "place-bamu",
+      "name": "Dr. Babasaheb Ambedkar Marathwada University",
+      "area": "University Road",
+      "category": "college",
+      "lat": 19.9006,
+      "lng": 75.3118,
+      "nearestStopId": "demo-bamu",
+      "keywords": ["bamu", "university", "vidyapeeth", "exam centre", "campus"]
+    },
+    {
+      "id": "place-geca",
+      "name": "Government College of Engineering",
+      "area": "Osmanpura / Station Road",
+      "category": "college",
+      "lat": 19.8682,
+      "lng": 75.3237,
+      "nearestStopId": "demo-osmanpura",
+      "keywords": ["geca", "engineering college", "government college", "exam"]
+    },
+    {
+      "id": "place-mgm",
+      "name": "MGM Medical College & Hospital",
+      "area": "N-6 CIDCO",
+      "category": "hospital",
+      "lat": 19.8797,
+      "lng": 75.3556,
+      "nearestStopId": "demo-cidco",
+      "keywords": ["mgm", "mgm hospital", "mgm medical", "cidco n6"]
+    },
+    {
+      "id": "place-kranti",
+      "name": "Kranti Chowk",
+      "area": "Central Junction",
+      "category": "landmark",
+      "lat": 19.8732,
+      "lng": 75.3292,
+      "nearestStopId": "demo-kranti",
+      "keywords": ["kranti chowk", "kranti", "samarth nagar"]
+    },
+    {
+      "id": "place-osmanpura",
+      "name": "Osmanpura Circle",
+      "area": "Osmanpura",
+      "category": "landmark",
+      "lat": 19.8669,
+      "lng": 75.3257,
+      "nearestStopId": "demo-osmanpura",
+      "keywords": ["osmanpura", "eye clinic", "diagnostic", "clinic"]
+    },
+    {
+      "id": "place-cidco",
+      "name": "CIDCO Connaught Place",
+      "area": "CIDCO N-5 / Town Centre",
+      "category": "landmark",
+      "lat": 19.8726,
+      "lng": 75.3574,
+      "nearestStopId": "demo-cidco",
+      "keywords": ["cidco", "connaught", "town centre", "n5", "n-5"]
+    },
+    {
+      "id": "place-prozone",
+      "name": "Prozone Mall / API Corner",
+      "area": "Jalna Road East",
+      "category": "landmark",
+      "lat": 19.8759,
+      "lng": 75.3712,
+      "nearestStopId": "demo-prozone",
+      "keywords": ["prozone", "api corner", "jalna road", "chikalthana"]
+    },
+    {
+      "id": "place-garkheda",
+      "name": "Garkheda Stadium & Parisar",
+      "area": "Garkheda",
+      "category": "landmark",
+      "lat": 19.8586,
+      "lng": 75.3446,
+      "nearestStopId": "demo-garkheda",
+      "keywords": ["garkheda", "stadium", "divisional sports", "kailash nagar"]
+    },
+    {
+      "id": "place-waluj",
+      "name": "Waluj MIDC",
+      "area": "Waluj Industrial Area",
+      "category": "landmark",
+      "lat": 19.8408,
+      "lng": 75.2367,
+      "nearestStopId": "demo-waluj",
+      "keywords": ["waluj", "midc", "bajajnagar", "pandharpur"]
+    },
+    {
+      "id": "place-maqbara",
+      "name": "Bibi Ka Maqbara",
+      "area": "Begumpura",
+      "category": "landmark",
+      "lat": 19.9015,
+      "lng": 75.3202,
+      "nearestStopId": "demo-bamu",
+      "keywords": ["bibi ka maqbara", "maqbara", "begumpura"]
+    },
+    {
+      "id": "place-airport",
+      "name": "Chikalthana Airport",
+      "area": "Jalna Road East",
+      "category": "transit",
+      "lat": 19.8627,
+      "lng": 75.3981,
+      "nearestStopId": "demo-prozone",
+      "keywords": ["airport", "chikalthana airport", "flight"]
+    },
+    {
+      "id": "place-shahgunj",
+      "name": "Shahgunj",
+      "area": "Old City Market",
+      "category": "landmark",
+      "lat": 19.8861,
+      "lng": 75.3282,
+      "nearestStopId": "demo-cbs",
+      "keywords": ["shahgunj", "market", "old city"]
+    },
+    {
+      "id": "place-nirala",
+      "name": "Nirala Bazar",
+      "area": "Samarth Nagar",
+      "category": "landmark",
+      "lat": 19.8806,
+      "lng": 75.3316,
+      "nearestStopId": "demo-kranti",
+      "keywords": ["nirala", "nirala bazar", "samarth nagar"]
+    }
+  ]
+}

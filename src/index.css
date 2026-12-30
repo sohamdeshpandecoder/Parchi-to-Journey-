@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-navy-950: #071120;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #132b4f;
+  --color-navy-700: #1d3d6d;
+  --color-teal-700: #0b5f63;
+  --color-teal-600: #0d7377;
+  --color-teal-500: #14919b;
+  --color-emerald-700: #047857;
+  --color-emerald-600: #059669;
+  --color-canvas: #f4f7fa;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+
+  .font-marathi {
+    font-family: var(--font-devanagari);
+  }
+
+  :focus-visible {
+    outline: 2px solid #0d7377;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #2dd4bf;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Comfortable spacing for mobile safe areas */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
